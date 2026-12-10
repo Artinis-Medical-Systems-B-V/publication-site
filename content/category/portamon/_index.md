@@ -1,4 +1,5 @@
 ---
+lastmod: "2026-12-10"
 title: "PortaMon"
 subtitle: "The gold-standard research device for the measurement of muscle oxygenation"
 description: ""

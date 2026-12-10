@@ -1,4 +1,5 @@
 ---
+lastmod: "2026-12-10"
 title: "OctaMon"
 subtitle: "One-of-a-kind wearable & customisable 8-channel fNIRS"
 description: ""

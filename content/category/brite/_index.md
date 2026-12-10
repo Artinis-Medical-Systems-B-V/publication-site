@@ -1,4 +1,5 @@
 ---
+lastmod: "2026-12-10"
 title: "Brite"
 subtitle: "A wearable & flexible multi-channel NIRS device for brain oxygenation measurement"
 description: ""

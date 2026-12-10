@@ -1,4 +1,5 @@
 ---
+lastmod: "2026-12-10"
 title: "OxyMon"
 subtitle: "Our most advanced and versatile fNIRS system"
 description: ""

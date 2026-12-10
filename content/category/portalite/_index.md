@@ -1,4 +1,5 @@
 ---
+lastmod: "2026-12-10"
 title: "PortaLite"
 subtitle: "A portable cerebral oxygenation monitoring device"
 description: ""
